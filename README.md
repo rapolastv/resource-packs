@@ -1,2 +1,1 @@
-# resource-packs
-Where i publish resource packs and sometimes use it
+# I can't make a repository without files
